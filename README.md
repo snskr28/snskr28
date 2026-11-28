@@ -1,98 +1,123 @@
 <a href="https://sanskarbosmia.online">
-  <img src="./assets/header.svg" width="100%" alt="Sanskar Bosmia: Backend .NET engineer, Azure Solutions Architect Expert" />
+  <img src="./assets/header.svg" width="100%" alt="Sanskar Bosmia, Backend .NET engineer in Bengaluru. From idea to shipped." />
 </a>
 
 <p align="center">
-  <a href="https://sanskarbosmia.online"><img src="https://img.shields.io/badge/portfolio-sanskarbosmia.online-ff5a1f?style=for-the-badge&labelColor=111214" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/sanskarbosmia"><img src="https://img.shields.io/badge/linkedin-sanskarbosmia-e7e6e3?style=for-the-badge&labelColor=111214" alt="LinkedIn" /></a>
-  <a href="mailto:sanskarbosmia@gmail.com"><img src="https://img.shields.io/badge/email-say_hello-e7e6e3?style=for-the-badge&labelColor=111214" alt="Email" /></a>
+  <a href="https://sanskarbosmia.online"><img src="https://img.shields.io/badge/portfolio-sanskarbosmia.online-e2725b?style=for-the-badge&labelColor=1f3a2e" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/sanskarbosmia"><img src="https://img.shields.io/badge/linkedin-sanskarbosmia-f3eee2?style=for-the-badge&labelColor=1f3a2e" alt="LinkedIn" /></a>
+  <a href="mailto:sanskarbosmia@gmail.com"><img src="https://img.shields.io/badge/email-say_hello-f3eee2?style=for-the-badge&labelColor=1f3a2e" alt="Email" /></a>
 </p>
 
 ### `> whoami`
 
-I'm a backend engineer who builds products end to end. By day I write **C# / ASP.NET Core (.NET 8)** APIs and **SQL Server** data models for a fintech platform that refinances student loans and manages investor capital. On the side I build and ship my own products, from a multi-tenant SaaS to AI pipelines.
+I take products the whole way: the database, the APIs, the deploy and the screens people use. I'm a **Software Engineer at Interbiz Consulting**, where I build the backend of a fintech platform for student-loan refinancing and investments in **C#, ASP.NET Core (.NET 8) and SQL Server**. Lately that has meant APIs that answer **90% faster**.
 
-My favourite kind of work is making things fast and correct: finding the query that runs in memory when it should run in the database, and closing the gap that lets one tenant read another's data.
+On the side I build my own products, from a restaurant SaaS I run alone to AI pipelines that publish a YouTube channel.
 
 ```csharp
 var sanskar = new Engineer
 {
-    Role      = "Software Engineer · Backend .NET",
-    Based     = "Bengaluru, India",
-    Stack     = [ "C#", "ASP.NET Core", "EF Core", "SQL Server", "Azure", "Angular", "Next.js" ],
-    Certified = [ "AZ-305", "AZ-104", "DP-900", "PL-400", "PL-600" ],
-    Believes  = "IQueryable until proven otherwise",
-    OpenTo    = "Backend / full-stack .NET roles",
+    Role       = "Software Engineer · Backend .NET",
+    Based      = "Bengaluru, India · open to relocation",
+    Stack      = [ "C#", ".NET 8", "EF Core", "SQL Server",
+                   "Cosmos DB", "Azure", "Angular", "Next.js" ],
+    Certified  = [ "AZ-305", "PL-600", "AZ-104", "PL-400", "DP-600", "DP-900" ],
+    Believes   = "IQueryable until proven otherwise",
+    LookingFor = "Backend .NET + Azure roles",
 };
 ```
 
 <br />
 
-## `01` &nbsp;Proof of work
-
-> Numbers over adjectives. Each line below happened in production or is live on the internet.
+## `01` &nbsp;Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### ⚡ Fintech capital-planning platform
-<sub>DAY JOB · student-loan refinancing &amp; investments</sub>
+#### ⚡ Fintech APIs, 90% faster
+<sub>CLIENT WORK · INTERBIZ CONSULTING · JUNE 2024 → NOW</sub>
 
-- **90% faster APIs:** moved filtering from in-memory `IEnumerable` to database-side `IQueryable`, projected to lean DTOs and restructured joins
-- **140+ tables** across two relational databases (investor and borrower systems)
-- **20+ REST APIs** in .NET 8 with Clean Architecture, Repository + Unit of Work
-- Predictive **cash-flow forecasting**, a SQL Server → **Cosmos DB** migration, JWT / OAuth 2.0 / RBAC for 50+ users
-- Runs on Azure App Service, Front Door and Azure SQL
+The backend of a student-loan refinancing and investment platform's capital-planning module: the APIs, the forecasting and the queries behind every report investors and borrowers see.
+
+- **−90% API response time** after moving filtering, projection and joins into SQL Server across **140+ tables**
+- **20+ REST APIs** in .NET 8 with EF Core and LINQ, Clean Architecture, Repository + Unit of Work
+- **Cash-flow forecasting** models that teams use to plan capital
+- Helped move SQL Server data to **Cosmos DB**; JWT / OAuth 2.0 / RBAC for **50+ users**
+
+<sub>C# · .NET 8 · EF Core · SQL Server · Cosmos DB · Angular · Azure</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### 🍽️ TableScan · [tablescan.in](https://tablescan.in)
-<sub>SOLO FOUNDER · QR menu &amp; table-ordering SaaS</sub>
+#### 🍽️ TableScan, built alone · [tablescan.in](https://tablescan.in)
+<sub>FOUNDER AND ONLY ENGINEER</sub>
 
-- Diners scan a table QR, order with no app, and the order lands on a **live kitchen board**
-- **Multi-tenant** isolation with PostgreSQL **row-level security** and signed per-table QR tokens
-- Fixed a realtime race with one **transactional PL/pgSQL** function, so the kitchen only sees committed orders
-- Thermal-printer billing, demo-to-live onboarding, Vitest + property-based tests
+A multi-tenant SaaS for restaurants. Diners scan the QR on their table, order without an app, and the order lands on a live kitchen board in a second.
 
-<sub>Next.js · TypeScript · Supabase · Vercel</sub>
+- Every restaurant's data isolated with PostgreSQL **row-level security**, plus a **signed QR token** per table so prices can't be tampered with
+- Order and line items written in one **transactional PL/pgSQL** function, so the kitchen only sees complete orders
+- 80 mm thermal-printer bills, one-switch demo-to-live onboarding, Cloudinary images
+- Core logic covered with **Vitest** and property-based tests
+
+<sub>Next.js · TypeScript · PostgreSQL (Supabase) · Vercel</sub>
+
+</td>
+</tr>
+</table>
+
+#### More on GitHub
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**🎬 [yt-autopilot](https://github.com/snskr28/yt-autopilot)**<br />
+<sub>Python</sub>
+
+Writes, voices, edits and uploads a science channel: a Short every day, two long videos a week, nothing published until I approve the script.
+
+</td>
+<td width="33%" valign="top">
+
+**🤖 [ai-job-search](https://github.com/snskr28/ai-job-search)**<br />
+<sub>Python · Claude Code</sub>
+
+A job search that runs on your machine: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.
+
+</td>
+<td width="33%" valign="top">
+
+**📈 [market-intelligence-system](https://github.com/snskr28/market-intelligence-system)**<br />
+<sub>C#</sub>
+
+Scores sentiment in Hindi and English posts about Indian indices and turns it into trading signals.
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-#### 🤖 [ai-job-search](https://github.com/snskr28/ai-job-search)
-<sub>OPEN SOURCE · Python · Claude Code</sub>
+**📦 [product-inventory-management](https://github.com/snskr28/product-inventory-management)**<br />
+<sub>C# · Clean Architecture</sub>
 
-A job search that runs on your own machine: evaluate postings, tailor CVs, write cover letters and prep for interviews. Fork it and own it.
-
-</td>
-<td width="50%" valign="top">
-
-#### 🎬 [yt-autopilot](https://github.com/snskr28/yt-autopilot)
-<sub>OPEN SOURCE · Python</sub>
-
-A faceless science YouTube pipeline: script, voice, visuals and upload, built from free tools plus headless Claude Code.
+Inventory backend: products, stock levels and an audit trail of every movement.
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-#### 📈 [market-intelligence-system](https://github.com/snskr28/market-intelligence-system)
-<sub>C# · NLP · data pipeline</sub>
+**💸 [PennyPilot](https://github.com/snskr28/PennyPilot)**<br />
+<sub>C# · TypeScript</sub>
 
-Collects Indian stock-market chatter, extracts sentiment and turns it into quantitative trading signals, stored in a columnar format.
+An expense and income tracker with per-user categories, filters and charts.
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-#### 💼 [PennyPilot](https://github.com/snskr28/PennyPilot) · [portfolio dashboard](https://github.com/snskr28/portfolio-management-app)
-<sub>Angular · ASP.NET Core · PostgreSQL</sub>
+**📊 [portfolio-management-app](https://github.com/snskr28/portfolio-management-app)**<br />
+<sub>TypeScript</sub>
 
-A JWT-secured expense and income tracker, plus an investment dashboard with equity curves, drawdown analysis and benchmarking.
+Equity curve, drawdown and month-on-month returns charted from a fund's NAV history.
 
 </td>
 </tr>
@@ -100,48 +125,47 @@ A JWT-secured expense and income tracker, plus an investment dashboard with equi
 
 <br />
 
-## `02` &nbsp;Toolbox
+## `02` &nbsp;Follow a request through what I build
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-111214?style=flat-square&logo=dotnet&logoColor=ff5a1f" alt="C#" />
-  <img src="https://img.shields.io/badge/ASP.NET_Core-111214?style=flat-square&logo=dotnet&logoColor=ff5a1f" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/EF_Core-111214?style=flat-square" alt="Entity Framework Core" />
-  <img src="https://img.shields.io/badge/SQL_Server-111214?style=flat-square" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/PostgreSQL-111214?style=flat-square&logo=postgresql&logoColor=ff5a1f" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Cosmos_DB-111214?style=flat-square" alt="Cosmos DB" />
-  <img src="https://img.shields.io/badge/Redis-111214?style=flat-square&logo=redis&logoColor=ff5a1f" alt="Redis" />
-  <img src="https://img.shields.io/badge/Azure-111214?style=flat-square" alt="Azure" />
-  <img src="https://img.shields.io/badge/Docker-111214?style=flat-square&logo=docker&logoColor=ff5a1f" alt="Docker" />
-  <img src="https://img.shields.io/badge/Azure_DevOps-111214?style=flat-square" alt="Azure DevOps" />
-  <img src="https://img.shields.io/badge/TypeScript-111214?style=flat-square&logo=typescript&logoColor=ff5a1f" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Angular-111214?style=flat-square&logo=angular&logoColor=ff5a1f" alt="Angular" />
-  <img src="https://img.shields.io/badge/Next.js-111214?style=flat-square&logo=nextdotjs&logoColor=ff5a1f" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-111214?style=flat-square&logo=react&logoColor=ff5a1f" alt="React" />
-  <img src="https://img.shields.io/badge/Python-111214?style=flat-square&logo=python&logoColor=ff5a1f" alt="Python" />
-  <img src="https://img.shields.io/badge/xUnit-111214?style=flat-square" alt="xUnit" />
-</p>
+Every product I work on has the same path from a screen to the data.
 
-**Architecture & security:** Clean Architecture · Repository + Unit of Work · DI · REST API design · JWT · OAuth 2.0 · RBAC
+| | Step | What I do there | Tools |
+|:-:|:--|:--|:--|
+| 🖥️ | **Client** | Dashboards and product screens on top of my APIs | Angular · Next.js · React · TypeScript |
+| 🌐 | **Edge** | Routing, caching and deploys in front of the API | Azure Front Door · App Service · Vercel · Docker |
+| 🔌 | **API** | REST endpoints, auth and validation | ASP.NET Core · .NET 8 · JWT · OAuth 2.0 · RBAC |
+| 🧠 | **Domain** | Business rules, forecasting and aggregation | C# · Clean Architecture · Repository + UoW · xUnit |
+| 🗄️ | **Data** | Schemas, queries that run in the database, migrations | SQL Server · Azure SQL · Cosmos DB · PostgreSQL · Redis |
 
 <br />
 
-## `03` &nbsp;Certified
+## `03` &nbsp;Six Microsoft certifications
 
 <p>
-  <a href="https://learn.microsoft.com/en-us/users/sanskarbosmia-7242/credentials/162588d5dd8778f6"><img src="https://img.shields.io/badge/AZ--305-Azure_Solutions_Architect_Expert-ff5a1f?style=for-the-badge&labelColor=111214" alt="AZ-305 Azure Solutions Architect Expert" /></a>
-  <a href="https://learn.microsoft.com/en-us/users/sanskarbosmia-7242/credentials/cd85f1bdb683eed7"><img src="https://img.shields.io/badge/AZ--104-Azure_Administrator-e7e6e3?style=for-the-badge&labelColor=111214" alt="AZ-104 Azure Administrator Associate" /></a>
-  <a href="https://learn.microsoft.com/en-us/users/sanskarbosmia-7242/credentials/2fa4e74f5be280dd"><img src="https://img.shields.io/badge/DP--900-Azure_Data_Fundamentals-e7e6e3?style=for-the-badge&labelColor=111214" alt="DP-900 Azure Data Fundamentals" /></a>
-  <img src="https://img.shields.io/badge/PL--600-Power_Platform_Solution_Architect-ff5a1f?style=for-the-badge&labelColor=111214" alt="PL-600 Power Platform Solution Architect Expert" />
-  <img src="https://img.shields.io/badge/PL--400-Power_Platform_Developer-e7e6e3?style=for-the-badge&labelColor=111214" alt="PL-400 Power Platform Developer Associate" />
+  <a href="https://learn.microsoft.com/en-us/users/sanskarbosmia-7242/credentials/162588d5dd8778f6"><img src="https://img.shields.io/badge/expert-AZ--305_Azure_Solutions_Architect-e2725b?style=for-the-badge&labelColor=1f3a2e" alt="AZ-305 Azure Solutions Architect Expert" /></a>
+  <img src="https://img.shields.io/badge/expert-PL--600_Power_Platform_Solution_Architect-e2725b?style=for-the-badge&labelColor=1f3a2e" alt="PL-600 Power Platform Solution Architect Expert" />
+  <a href="https://learn.microsoft.com/en-us/users/sanskarbosmia-7242/credentials/cd85f1bdb683eed7"><img src="https://img.shields.io/badge/associate-AZ--104_Azure_Administrator-2f5d46?style=for-the-badge&labelColor=1f3a2e" alt="AZ-104 Azure Administrator Associate" /></a>
+  <img src="https://img.shields.io/badge/associate-PL--400_Power_Platform_Developer-2f5d46?style=for-the-badge&labelColor=1f3a2e" alt="PL-400 Power Platform Developer Associate" />
+  <img src="https://img.shields.io/badge/associate-DP--600_Fabric_Analytics_Engineer-2f5d46?style=for-the-badge&labelColor=1f3a2e" alt="DP-600 Fabric Analytics Engineer Associate" />
+  <a href="https://learn.microsoft.com/en-us/users/sanskarbosmia-7242/credentials/2fa4e74f5be280dd"><img src="https://img.shields.io/badge/fundamentals-DP--900_Azure_Data-819a88?style=for-the-badge&labelColor=1f3a2e" alt="DP-900 Azure Data Fundamentals" /></a>
 </p>
-
-<sub>Azure badges link to their Microsoft Learn verification.</sub>
 
 <br />
 
-## `04` &nbsp;Build log
+## `04` &nbsp;Where I've been
 
-<img src="./assets/stats.svg" width="100%" alt="GitHub stats: contributions, streaks, language mix and weekly activity" />
+```text
+2023        MCA · Guru Ghasidas Vishwavidyalaya, Bilaspur · CGPA 8.41
+alongside   Founder and engineer · TableScan, a QR ordering SaaS for restaurants
+2024 → now  Software Engineer · Interbiz Consulting, on a fintech lending and investment platform
+next        Your team? Backend .NET and Azure, in Bengaluru or wherever the work is
+```
+
+<br />
+
+## `05` &nbsp;Build log
+
+<img src="./assets/stats.svg" width="100%" alt="GitHub stats: contributions, active days, language mix and weekly activity" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/snskr28/snskr28/output/snake-dark.svg" />
@@ -150,10 +174,10 @@ A JWT-secured expense and income tracker, plus an investment dashboard with equi
 
 <br />
 
+<h3 align="center">Let's build the next one.</h3>
+
 <p align="center">
-  <sub>
-    <code>git commit -m "let's build something"</code> &nbsp;·&nbsp;
-    <a href="https://sanskarbosmia.online">sanskarbosmia.online</a> &nbsp;·&nbsp;
-    <a href="mailto:sanskarbosmia@gmail.com">sanskarbosmia@gmail.com</a>
-  </sub>
+  <a href="https://sanskarbosmia.online">sanskarbosmia.online</a> &nbsp;·&nbsp;
+  <a href="mailto:sanskarbosmia@gmail.com">sanskarbosmia@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/sanskarbosmia">LinkedIn</a>
 </p>

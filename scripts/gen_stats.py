@@ -98,9 +98,9 @@ def build(u):
     a = s.append
     a(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="GitHub stats for {USER}">')
     a("""<style>
-.mono{font-family:ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,monospace}
-.disp{font-family:'Archivo Black','Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif;font-weight:900}
-.ink{fill:#e7e6e3}.ink2{fill:#b4ada1}.ink3{fill:#8a857c}.sig{fill:#ff5a1f}
+.mono{font-family:'IBM Plex Mono',ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,monospace}
+.disp{font-family:Anton,Impact,'Haettenschweiler','Arial Narrow Bold',sans-serif;font-weight:400}
+.ink{fill:#f3eee2}.ink2{fill:#c9d3c6}.ink3{fill:#9fb3a5}.sig{fill:#e2725b}
 .tile{opacity:0;animation:in .6s cubic-bezier(.22,1,.36,1) forwards}
 @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.1s cubic-bezier(.22,1,.36,1) .5s forwards}
@@ -109,8 +109,8 @@ def build(u):
 @keyframes rise{to{transform:scaleY(1)}}
 @media (prefers-reduced-motion:reduce){.tile,.bar,.cell{animation:none!important;opacity:1;transform:none}}
 </style>""")
-    a(f'<rect width="{W}" height="{H}" rx="18" fill="#111214"/>')
-    a(f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="17.5" fill="none" stroke="#2a2d32"/>')
+    a(f'<rect width="{W}" height="{H}" rx="18" fill="#1f3a2e"/>')
+    a(f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="17.5" fill="none" stroke="#2f5d46"/>')
     a('<text x="40" y="48" class="mono sig" font-size="14" letter-spacing="2">// BUILD LOG</text>')
     a(f'<text x="{W-40}" y="48" text-anchor="end" class="mono ink3" font-size="13" letter-spacing="1">auto-updated {date.today():%d %b %Y}</text>')
 
@@ -120,16 +120,16 @@ def build(u):
         x = x0 + (i % 3) * (tw + gx)
         y = y0 + (i // 3) * (th + gy)
         a(f'<g class="tile" style="animation-delay:{i*90}ms">')
-        a(f'<rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="10" fill="#18191c" stroke="#2a2d32"/>')
-        a(f'<rect x="{x}" y="{y+22}" width="3" height="30" fill="#ff5a1f"/>')
-        a(f'<text x="{x+20}" y="{y+56}" class="disp ink" font-size="40">{escape(val)}</text>')
+        a(f'<rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="10" fill="#264536" stroke="#2f5d46"/>')
+        a(f'<rect x="{x}" y="{y+22}" width="3" height="30" fill="#e2725b"/>')
+        a(f'<text x="{x+20}" y="{y+56}" class="disp ink" font-size="46">{escape(val)}</text>')
         a(f'<text x="{x+20}" y="{y+84}" class="mono ink3" font-size="12" letter-spacing=".5">{escape(label)}</text>')
         a("</g>")
 
     # language mix
     lx, lw = 690, 470
     a(f'<text x="{lx}" y="92" class="mono ink2" font-size="13" letter-spacing="1.5">LANGUAGE MIX · PUBLIC REPOS</text>')
-    shades = ["#ff5a1f", "#e7e6e3", "#b4ada1", "#8a857c", "#5a5d63"]
+    shades = ["#e2725b", "#f3eee2", "#c9d3c6", "#819a88", "#4c6b58"]
     cx = lx
     for i, (n, v) in enumerate(top):
         w = lw * v / lang_total
@@ -150,7 +150,7 @@ def build(u):
     bw = lw / 52
     for i, v in enumerate(sums):
         h = 4 + 46 * v / peak
-        fill = "#ff5a1f" if v == peak else ("#e7e6e3" if v else "#2a2d32")
+        fill = "#e2725b" if v == peak else ("#f3eee2" if v else "#2f5d46")
         op = "1" if v == peak else (f"{0.35 + 0.5 * v / peak:.2f}" if v else "1")
         a(f'<rect class="cell" style="animation-delay:{700+i*14}ms" x="{lx + i*bw:.1f}" y="{306-h:.1f}" width="{bw-2.5:.1f}" height="{h:.1f}" rx="2" fill="{fill}" fill-opacity="{op}"/>')
     a("</svg>")
