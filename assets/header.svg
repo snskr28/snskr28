@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Sanskar Bosmia, Backend .NET engineer and Azure Solutions Architect Expert">
+  <style>
+    .disp { font-family: 'Archivo Black','Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif; font-weight: 900; }
+    .mono { font-family: ui-monospace,'Cascadia Code','SF Mono',Menlo,Consolas,monospace; }
+    .ink { fill: #e7e6e3; } .ink2 { fill: #b4ada1; } .ink3 { fill: #8a857c; } .sig { fill: #ff5a1f; }
+
+    /* exploded stack: plates breathe apart and back together */
+    .p0 { animation: p0 7s cubic-bezier(.65,0,.35,1) infinite; }
+    .p1 { animation: p1 7s cubic-bezier(.65,0,.35,1) infinite; }
+    .p2 { animation: p2 7s cubic-bezier(.65,0,.35,1) infinite; }
+    .p3 { animation: p3 7s cubic-bezier(.65,0,.35,1) infinite; }
+    @keyframes p0 { 0%,12%,88%,100% { transform: translateY(66px) } 38%,62% { transform: translateY(0) } }
+    @keyframes p1 { 0%,12%,88%,100% { transform: translateY(22px) } 38%,62% { transform: translateY(0) } }
+    @keyframes p2 { 0%,12%,88%,100% { transform: translateY(-22px) } 38%,62% { transform: translateY(0) } }
+    @keyframes p3 { 0%,12%,88%,100% { transform: translateY(-66px) } 38%,62% { transform: translateY(0) } }
+
+    /* a request lighting each layer in turn */
+    .lit { fill: #ff5a1f; opacity: 0; animation: lit 7s linear infinite; }
+    .l1 { animation-delay: .45s } .l2 { animation-delay: .9s } .l3 { animation-delay: 1.35s }
+    @keyframes lit { 0%,36% { opacity: 0 } 40% { opacity: .95 } 48% { opacity: 0 } 100% { opacity: 0 } }
+
+    .lbl { opacity: 0; animation: lbl 7s ease infinite; }
+    @keyframes lbl { 0%,30% { opacity: 0 } 40%,64% { opacity: 1 } 74%,100% { opacity: 0 } }
+
+    /* rotating tagline */
+    .t { opacity: 0; animation: t 12s infinite; }
+    .t1 { animation-delay: 0s } .t2 { animation-delay: 4s } .t3 { animation-delay: 8s }
+    @keyframes t { 0% { opacity: 0; transform: translateY(8px) } 3%,30% { opacity: 1; transform: translateY(0) } 33%,100% { opacity: 0; transform: translateY(-8px) } }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+
+    .rule { stroke-dasharray: 1088; stroke-dashoffset: 1088; animation: draw 2.2s cubic-bezier(.22,1,.36,1) .2s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0 } }
+    .dot { animation: pulse 2s ease-in-out infinite; transform-origin: 70px 46px; }
+    @keyframes pulse { 50% { opacity: .35 } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .p0,.p1,.p2,.p3,.lit,.t,.caret,.dot,.rule,.lbl { animation: none !important; }
+      .t1,.lbl { opacity: 1 } .rule { stroke-dashoffset: 0 }
+    }
+  </style>
+
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#e7e6e3" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="82%" cy="50%" r="45%">
+      <stop offset="0" stop-color="#ff5a1f" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="360" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="360" fill="#111214"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <rect width="1200" height="360" fill="url(#glow)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="359" rx="17.5" fill="none" stroke="#2a2d32"/>
+
+  <!-- status line -->
+  <circle class="dot" cx="70" cy="46" r="5" fill="#ff5a1f"/>
+  <text x="84" y="51" class="mono ink2" font-size="15" letter-spacing="1.5">OPEN TO BACKEND / FULL-STACK .NET ROLES · BENGALURU, IN</text>
+
+  <!-- name -->
+  <text x="56" y="160" class="disp ink" font-size="104" letter-spacing="-2">SANSKAR</text>
+  <text x="56" y="262" class="disp ink" font-size="104" letter-spacing="-2">BOSMIA<tspan class="sig">.</tspan></text>
+
+  <!-- tagline -->
+  <g class="mono" font-size="19">
+    <text x="58" y="312" class="sig">&gt;</text>
+    <text x="80" y="312" class="ink t t1">I make slow APIs fast. 90% faster, measured.</text>
+    <text x="80" y="312" class="ink t t2">Backend .NET engineer. C#, ASP.NET Core, SQL Server.</text>
+    <text x="80" y="312" class="ink t t3">Azure Solutions Architect Expert. I ship end to end.</text>
+  </g>
+
+  <line class="rule" x1="56" y1="334" x2="1144" y2="334" stroke="#ff5a1f" stroke-width="2"/>
+
+  <!-- exploded stack: Edge / API / Domain / Data -->
+  <g transform="translate(985 0)">
+    <!-- DATA (bottom) -->
+    <g class="p3">
+      <polygon points="-150,270 0,330 0,344 -150,284" fill="#1f2124"/>
+      <polygon points="0,330 150,270 150,284 0,344" fill="#18191c"/>
+      <polygon points="0,210 150,270 0,330 -150,270" fill="#34373d" stroke="#8a857c" stroke-opacity=".35"/>
+      <polygon class="lit l3" points="0,210 150,270 0,330 -150,270"/>
+      <g class="lbl"><line x1="-150" y1="270" x2="-196" y2="270" stroke="#ff5a1f"/><text x="-202" y="275" text-anchor="end" class="mono ink2" font-size="13" letter-spacing="1.5">DATA</text></g>
+    </g>
+    <!-- DOMAIN -->
+    <g class="p2">
+      <polygon points="-150,204 0,264 0,278 -150,218" fill="#1f2124"/>
+      <polygon points="0,264 150,204 150,218 0,278" fill="#18191c"/>
+      <polygon points="0,144 150,204 0,264 -150,204" fill="#2a2d32" stroke="#8a857c" stroke-opacity=".35"/>
+      <polygon class="lit l2" points="0,144 150,204 0,264 -150,204"/>
+      <g class="lbl"><line x1="-150" y1="204" x2="-196" y2="204" stroke="#ff5a1f"/><text x="-202" y="209" text-anchor="end" class="mono ink2" font-size="13" letter-spacing="1.5">DOMAIN</text></g>
+    </g>
+    <!-- API -->
+    <g class="p1">
+      <polygon points="-150,138 0,198 0,212 -150,152" fill="#1f2124"/>
+      <polygon points="0,198 150,138 150,152 0,212" fill="#18191c"/>
+      <polygon points="0,78 150,138 0,198 -150,138" fill="#2a2d32" stroke="#8a857c" stroke-opacity=".35"/>
+      <polygon class="lit l1" points="0,78 150,138 0,198 -150,138"/>
+      <g class="lbl"><line x1="-150" y1="138" x2="-196" y2="138" stroke="#ff5a1f"/><text x="-202" y="143" text-anchor="end" class="mono ink2" font-size="13" letter-spacing="1.5">API</text></g>
+    </g>
+    <!-- EDGE (top) -->
+    <g class="p0">
+      <polygon points="-150,72 0,132 0,146 -150,86" fill="#1f2124"/>
+      <polygon points="0,132 150,72 150,86 0,146" fill="#18191c"/>
+      <polygon points="0,12 150,72 0,132 -150,72" fill="#34373d" stroke="#8a857c" stroke-opacity=".35"/>
+      <polygon class="lit" points="0,12 150,72 0,132 -150,72"/>
+      <g class="lbl"><line x1="-150" y1="72" x2="-196" y2="72" stroke="#ff5a1f"/><text x="-202" y="77" text-anchor="end" class="mono ink2" font-size="13" letter-spacing="1.5">EDGE</text></g>
+    </g>
+  </g>
+</svg>
