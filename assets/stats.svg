@@ -18,13 +18,13 @@
 <g class="tile" style="animation-delay:0ms">
 <rect x="40" y="70" width="196" height="104" rx="10" fill="#264536" stroke="#2f5d46"/>
 <rect x="40" y="92" width="3" height="30" fill="#e2725b"/>
-<text x="60" y="126" class="disp ink" font-size="46">280</text>
+<text x="60" y="126" class="disp ink" font-size="46">281</text>
 <text x="60" y="154" class="mono ink3" font-size="12" letter-spacing=".5">contributions · 1y</text>
 </g>
 <g class="tile" style="animation-delay:90ms">
 <rect x="248" y="70" width="196" height="104" rx="10" fill="#264536" stroke="#2f5d46"/>
 <rect x="248" y="92" width="3" height="30" fill="#e2725b"/>
-<text x="268" y="126" class="disp ink" font-size="46">157</text>
+<text x="268" y="126" class="disp ink" font-size="46">158</text>
 <text x="268" y="154" class="mono ink3" font-size="12" letter-spacing=".5">commits · 1y</text>
 </g>
 <g class="tile" style="animation-delay:180ms">
@@ -124,5 +124,5 @@
 <rect class="cell" style="animation-delay:1372ms" x="1123.8" y="300.8" width="6.5" height="5.2" rx="2" fill="#f3eee2" fill-opacity="0.36"/>
 <rect class="cell" style="animation-delay:1386ms" x="1132.9" y="292.6" width="6.5" height="13.4" rx="2" fill="#f3eee2" fill-opacity="0.45"/>
 <rect class="cell" style="animation-delay:1400ms" x="1141.9" y="295.5" width="6.5" height="10.5" rx="2" fill="#f3eee2" fill-opacity="0.42"/>
-<rect class="cell" style="animation-delay:1414ms" x="1151.0" y="294.9" width="6.5" height="11.1" rx="2" fill="#f3eee2" fill-opacity="0.43"/>
+<rect class="cell" style="animation-delay:1414ms" x="1151.0" y="294.3" width="6.5" height="11.7" rx="2" fill="#f3eee2" fill-opacity="0.43"/>
 </svg>
