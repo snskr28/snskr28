@@ -14,23 +14,23 @@
 <rect width="1200" height="330" rx="18" fill="#1f3a2e"/>
 <rect x=".5" y=".5" width="1199" height="329" rx="17.5" fill="none" stroke="#2f5d46"/>
 <text x="40" y="48" class="mono sig" font-size="14" letter-spacing="2">// BUILD LOG</text>
-<text x="1160" y="48" text-anchor="end" class="mono ink3" font-size="13" letter-spacing="1">auto-updated 06 Dec 2026</text>
+<text x="1160" y="48" text-anchor="end" class="mono ink3" font-size="13" letter-spacing="1">auto-updated 07 Dec 2026</text>
 <g class="tile" style="animation-delay:0ms">
 <rect x="40" y="70" width="196" height="104" rx="10" fill="#264536" stroke="#2f5d46"/>
 <rect x="40" y="92" width="3" height="30" fill="#e2725b"/>
-<text x="60" y="126" class="disp ink" font-size="46">298</text>
+<text x="60" y="126" class="disp ink" font-size="46">304</text>
 <text x="60" y="154" class="mono ink3" font-size="12" letter-spacing=".5">contributions · 1y</text>
 </g>
 <g class="tile" style="animation-delay:90ms">
 <rect x="248" y="70" width="196" height="104" rx="10" fill="#264536" stroke="#2f5d46"/>
 <rect x="248" y="92" width="3" height="30" fill="#e2725b"/>
-<text x="268" y="126" class="disp ink" font-size="46">158</text>
+<text x="268" y="126" class="disp ink" font-size="46">160</text>
 <text x="268" y="154" class="mono ink3" font-size="12" letter-spacing=".5">commits · 1y</text>
 </g>
 <g class="tile" style="animation-delay:180ms">
 <rect x="456" y="70" width="196" height="104" rx="10" fill="#264536" stroke="#2f5d46"/>
 <rect x="456" y="92" width="3" height="30" fill="#e2725b"/>
-<text x="476" y="126" class="disp ink" font-size="46">33</text>
+<text x="476" y="126" class="disp ink" font-size="46">34</text>
 <text x="476" y="154" class="mono ink3" font-size="12" letter-spacing=".5">active days · 1y</text>
 </g>
 <g class="tile" style="animation-delay:270ms">
@@ -42,7 +42,7 @@
 <g class="tile" style="animation-delay:360ms">
 <rect x="248" y="186" width="196" height="104" rx="10" fill="#264536" stroke="#2f5d46"/>
 <rect x="248" y="208" width="3" height="30" fill="#e2725b"/>
-<text x="268" y="242" class="disp ink" font-size="46">8</text>
+<text x="268" y="242" class="disp ink" font-size="46">9</text>
 <text x="268" y="270" class="mono ink3" font-size="12" letter-spacing=".5">public repos</text>
 </g>
 <g class="tile" style="animation-delay:450ms">
@@ -52,26 +52,26 @@
 <text x="476" y="270" class="mono ink3" font-size="12" letter-spacing=".5">longest streak</text>
 </g>
 <text x="690" y="92" class="mono ink2" font-size="13" letter-spacing="1.5">LANGUAGE MIX · PUBLIC REPOS</text>
-<rect class="bar" style="animation-delay:500ms" x="690.0" y="106" width="261.3" height="14" rx="3" fill="#e2725b"/>
-<rect class="bar" style="animation-delay:620ms" x="954.3" y="106" width="119.0" height="14" rx="3" fill="#f3eee2"/>
-<rect class="bar" style="animation-delay:740ms" x="1076.2" y="106" width="62.1" height="14" rx="3" fill="#c9d3c6"/>
-<rect class="bar" style="animation-delay:860ms" x="1141.3" y="106" width="12.4" height="14" rx="3" fill="#819a88"/>
-<rect class="bar" style="animation-delay:980ms" x="1156.7" y="106" width="1.0" height="14" rx="3" fill="#4c6b58"/>
+<rect class="bar" style="animation-delay:500ms" x="690.0" y="106" width="239.8" height="14" rx="3" fill="#e2725b"/>
+<rect class="bar" style="animation-delay:620ms" x="932.8" y="106" width="109.1" height="14" rx="3" fill="#f3eee2"/>
+<rect class="bar" style="animation-delay:740ms" x="1044.9" y="106" width="56.8" height="14" rx="3" fill="#c9d3c6"/>
+<rect class="bar" style="animation-delay:860ms" x="1104.7" y="106" width="38.2" height="14" rx="3" fill="#819a88"/>
+<rect class="bar" style="animation-delay:980ms" x="1145.9" y="106" width="11.1" height="14" rx="3" fill="#4c6b58"/>
 <rect x="690" y="142" width="10" height="10" rx="2" fill="#e2725b"/>
 <text x="710" y="152" class="mono ink" font-size="14">C#</text>
-<text x="900" y="152" text-anchor="end" class="mono ink3" font-size="13">56%</text>
+<text x="900" y="152" text-anchor="end" class="mono ink3" font-size="13">52%</text>
 <rect x="930" y="142" width="10" height="10" rx="2" fill="#f3eee2"/>
 <text x="950" y="152" class="mono ink" font-size="14">Python</text>
-<text x="1140" y="152" text-anchor="end" class="mono ink3" font-size="13">26%</text>
+<text x="1140" y="152" text-anchor="end" class="mono ink3" font-size="13">24%</text>
 <rect x="690" y="168" width="10" height="10" rx="2" fill="#c9d3c6"/>
 <text x="710" y="178" class="mono ink" font-size="14">TypeScript</text>
-<text x="900" y="178" text-anchor="end" class="mono ink3" font-size="13">14%</text>
+<text x="900" y="178" text-anchor="end" class="mono ink3" font-size="13">13%</text>
 <rect x="930" y="168" width="10" height="10" rx="2" fill="#819a88"/>
-<text x="950" y="178" class="mono ink" font-size="14">Java</text>
-<text x="1140" y="178" text-anchor="end" class="mono ink3" font-size="13">3%</text>
+<text x="950" y="178" class="mono ink" font-size="14">JavaScript</text>
+<text x="1140" y="178" text-anchor="end" class="mono ink3" font-size="13">9%</text>
 <rect x="690" y="194" width="10" height="10" rx="2" fill="#4c6b58"/>
-<text x="710" y="204" class="mono ink" font-size="14">PowerShell</text>
-<text x="900" y="204" text-anchor="end" class="mono ink3" font-size="13">1%</text>
+<text x="710" y="204" class="mono ink" font-size="14">Java</text>
+<text x="900" y="204" text-anchor="end" class="mono ink3" font-size="13">3%</text>
 <text x="690" y="244" class="mono ink2" font-size="13" letter-spacing="1.5">WEEKLY ACTIVITY · 52 WK</text>
 <rect class="cell" style="animation-delay:700ms" x="690.0" y="283.7" width="6.5" height="22.3" rx="2" fill="#f3eee2" fill-opacity="0.55"/>
 <rect class="cell" style="animation-delay:714ms" x="699.0" y="256.0" width="6.5" height="50.0" rx="2" fill="#e2725b" fill-opacity="1"/>
@@ -124,5 +124,5 @@
 <rect class="cell" style="animation-delay:1372ms" x="1123.8" y="295.5" width="6.5" height="10.5" rx="2" fill="#f3eee2" fill-opacity="0.42"/>
 <rect class="cell" style="animation-delay:1386ms" x="1132.9" y="294.3" width="6.5" height="11.7" rx="2" fill="#f3eee2" fill-opacity="0.43"/>
 <rect class="cell" style="animation-delay:1400ms" x="1141.9" y="292.6" width="6.5" height="13.4" rx="2" fill="#f3eee2" fill-opacity="0.45"/>
-<rect class="cell" style="animation-delay:1414ms" x="1151.0" y="301.4" width="6.5" height="4.6" rx="2" fill="#f3eee2" fill-opacity="0.36"/>
+<rect class="cell" style="animation-delay:1414ms" x="1151.0" y="297.9" width="6.5" height="8.1" rx="2" fill="#f3eee2" fill-opacity="0.39"/>
 </svg>
