@@ -14,7 +14,7 @@
 <rect width="1200" height="330" rx="18" fill="#1f3a2e"/>
 <rect x=".5" y=".5" width="1199" height="329" rx="17.5" fill="none" stroke="#2f5d46"/>
 <text x="40" y="48" class="mono sig" font-size="14" letter-spacing="2">// BUILD LOG</text>
-<text x="1160" y="48" text-anchor="end" class="mono ink3" font-size="13" letter-spacing="1">auto-updated 11 Dec 2026</text>
+<text x="1160" y="48" text-anchor="end" class="mono ink3" font-size="13" letter-spacing="1">auto-updated 12 Dec 2026</text>
 <g class="tile" style="animation-delay:0ms">
 <rect x="40" y="70" width="196" height="104" rx="10" fill="#264536" stroke="#2f5d46"/>
 <rect x="40" y="92" width="3" height="30" fill="#e2725b"/>
